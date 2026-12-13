@@ -1,14 +1,14 @@
 {
   "$schema": "https://docs.renovatebot.com/renovate-schema.json",
-  "description": "Roy's shared Renovate rules: one grouped update a week, majors only on approval",
+  "description": "Roy's shared Renovate rules: one grouped update early each week, majors only on approval",
   "extends": ["config:recommended"],
-  "schedule": ["* 0-8 * * 1"],
+  "schedule": ["* * * * 1-4"],
   "minimumReleaseAge": "3 days",
   "internalChecksFilter": "strict",
   "rangeStrategy": "bump",
   "lockFileMaintenance": {
     "enabled": true,
-    "schedule": ["* 0-8 * * 1"]
+    "schedule": ["* * * * 1-4"]
   },
   "packageRules": [
     {
