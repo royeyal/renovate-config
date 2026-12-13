@@ -20,6 +20,12 @@
       "groupSlug": "non-major"
     },
     {
+      "description": "Node stays on the bare major (24, the build images' default): no minor or patch pins in .node-version, setup-node or engines. A new major still waits for approval",
+      "matchDepNames": ["node"],
+      "matchUpdateTypes": ["minor", "patch"],
+      "enabled": false
+    },
+    {
       "description": "Majors wait until Roy ticks them on the Dependency Dashboard",
       "matchUpdateTypes": ["major"],
       "dependencyDashboardApproval": true
