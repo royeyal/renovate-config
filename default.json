@@ -7,8 +7,10 @@
   "internalChecksFilter": "strict",
   "rangeStrategy": "bump",
   "lockFileMaintenance": {
+    "description": "Lock file refreshes have no release date: under the default timestamp-required, minimumReleaseAge keeps them pending forever and they never automerge",
     "enabled": true,
-    "schedule": ["* * * * 1-4"]
+    "schedule": ["* * * * 1-4"],
+    "minimumReleaseAgeBehaviour": "timestamp-optional"
   },
   "packageRules": [
     {
